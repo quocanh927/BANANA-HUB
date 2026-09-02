@@ -35,13 +35,7 @@ local function getCurrentKey()
 end
 
 --==================================================
--- 🧪 DEBUG - IN KEY RA CONSOLE
---==================================================
-print("🔑 KEY SCRIPT:", getCurrentKey())
-print("📌 So sánh với key trên web!")
-
---==================================================
--- KIỂM TRA KEY 24H
+-- KIỂM TRA KEY TRONG 24H
 --==================================================
 local function isKeyValid(inputKey)
     local currentMinutes = math.floor(os.time() / 60)
@@ -56,13 +50,18 @@ local function isKeyValid(inputKey)
 end
 
 --==================================================
+-- 🧪 DEBUG - IN KEY RA CONSOLE
+--==================================================
+print("🔑 KEY SCRIPT:", getCurrentKey())
+
+--==================================================
 -- THÔNG TIN
 --==================================================
 local GET_KEY_URL = "https://link4m.net/Shnp0v"
 local LOADER_LINK = "https://raw.githubusercontent.com/aloaloalo322/sssdas/refs/heads/main/cc"
 
 --==================================================
--- GUI (GIỮ NGUYÊN)
+-- GUI
 --==================================================
 local Gui = Instance.new("ScreenGui")
 Gui.Name = "QuocAnhBananaMenu"
