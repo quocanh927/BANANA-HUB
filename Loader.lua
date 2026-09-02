@@ -57,7 +57,7 @@ print("🔑 KEY SCRIPT:", getCurrentKey())
 --==================================================
 -- THÔNG TIN
 --==================================================
-local GET_KEY_URL = "https://link4m.net/Shnp0v"
+local GET_KEY_URL = "https://link4m.org/rXcanDE"
 local LOADER_LINK = "https://raw.githubusercontent.com/aloaloalo322/sssdas/refs/heads/main/cc"
 
 --==================================================
