@@ -8,7 +8,7 @@ local GuiService = game:GetService("GuiService")
 local player = Players.LocalPlayer
 
 --==================================================
--- HÀM KEY (GIỐNG WEB, ĐỔI MỖI PHÚT)
+-- 🔥 HÀM KEY CHUẨN - GIỐNG HỆT WEB
 --==================================================
 local function generateKeyFromMinutes(minutes)
     local vnTime = os.time() + (7 * 3600)
@@ -26,13 +26,23 @@ local function generateKeyFromMinutes(minutes)
     return "BANANA-" .. hex1 .. "-" .. hex2 .. "-" .. hex3
 end
 
+--==================================================
 -- LẤY KEY HIỆN TẠI
+--==================================================
 local function getCurrentKey()
     local minutes = math.floor(os.time() / 60)
     return generateKeyFromMinutes(minutes)
 end
 
--- KIỂM TRA KEY CÓ HỢP LỆ TRONG 24H KHÔNG
+--==================================================
+-- 🧪 DEBUG - IN KEY RA CONSOLE
+--==================================================
+print("🔑 KEY SCRIPT:", getCurrentKey())
+print("📌 So sánh với key trên web!")
+
+--==================================================
+-- KIỂM TRA KEY 24H
+--==================================================
 local function isKeyValid(inputKey)
     local currentMinutes = math.floor(os.time() / 60)
     for offset = 0, 1440 do
@@ -44,8 +54,6 @@ local function isKeyValid(inputKey)
     end
     return false
 end
-
-local CORRECT_KEY = getCurrentKey()
 
 --==================================================
 -- THÔNG TIN
@@ -175,7 +183,7 @@ Status.Font = Enum.Font.Gotham
 Status.Parent = Main
 
 --==================================================
--- VERIFY (KIỂM TRA 24H)
+-- VERIFY
 --==================================================
 Verify.MouseButton1Click:Connect(function()
     if KeyBox.Text == "" then
@@ -187,6 +195,9 @@ Verify.MouseButton1Click:Connect(function()
     Status.Text = "● Verifying..."
     Status.TextColor3 = Color3.fromRGB(255,215,40)
     task.wait(0.6)
+
+    print("🔑 Key nhập:", KeyBox.Text)
+    print("🔑 Key hiện tại (script):", getCurrentKey())
 
     if isKeyValid(KeyBox.Text) then
         Status.Text = "● Key Verified ✓"
