@@ -15,7 +15,7 @@ local CONFIG = {
 	VALID_HOURS = 24,                       -- mỗi key dùng được 24 giờ
 	KEY_PREFIX = "BANANA",
 	MASTER_KEY = "TamthinhbucuNinh",        -- key riêng của bạn: luôn đúng, không cần lấy trên web (để "" để tắt)
-	GETKEY_LINK = "https://your-link-here", -- link lấy key (đổi thành link của bạn)
+	GETKEY_LINK = "https://super-blue-zzknxpkp.edgeone.dev/", -- link lấy key (đổi thành link của bạn)
 	FUTURE_TOLERANCE = 10,                  -- cho phép đồng hồ lệch tối đa bấy nhiêu phút
 	DEBUG = false,                          -- true = in thông tin dò lỗi ra console (xong nhớ tắt)
 	LOAD_TIME = 5,                          -- thời gian loading (giây)
@@ -296,11 +296,11 @@ banana(keyGroup, {
 })
 label(keyGroup, {
 	Position = UDim2.new(0, 0, 0, 38), Size = UDim2.new(1, 0, 0, 22),
-	Text = "XÁC THỰC KEY", Font = Enum.Font.GothamBlack, TextSize = 16, TextColor3 = YELLOW,
+	Text = "Banana Hub", Font = Enum.Font.GothamBlack, TextSize = 16, TextColor3 = YELLOW,
 })
 label(keyGroup, {
 	Position = UDim2.new(0, 0, 0, 59), Size = UDim2.new(1, 0, 0, 16),
-	Text = "Lấy key rồi dán vào ô bên dưới", TextSize = 12, TextColor3 = GRAY,
+	Text = "Banana Hub Premium", TextSize = 12, TextColor3 = GRAY,
 })
 
 label(keyGroup, {
